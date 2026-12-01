@@ -1,6 +1,6 @@
 import pathlib
 
-LINE = "You washed my blanket again. It took me three weeks to get it smelling right and you call that dirty."
+LINE = "You washed my blanket again — three weeks to get it smelling right and you call that dirty."
 
 def main():
     out = pathlib.Path("/output/entry.txt")
